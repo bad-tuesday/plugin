@@ -15,7 +15,7 @@ Bad Tuesday shows a business what insurance it has, what nothing covers, and wha
 Only to your business's own Bad Tuesday account, at app.badtuesday.co.uk. It sends:
 
 - insurance documents (policy summaries, certificates, renewal invites, quotes) as PDF or CSV, with a note of where each was found;
-- business totals you confirm: sales, payroll and staff numbers by country;
+- business totals: sales, payroll and staff numbers by country (totals only);
 - corrections you write.
 
 ## When it asks
