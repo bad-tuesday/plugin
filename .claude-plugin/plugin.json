@@ -1,0 +1,11 @@
+{
+  "name": "bad-tuesday",
+  "displayName": "Bad Tuesday",
+  "version": "1.0.0",
+  "description": "See your business's insurance cover, gaps and double cover, and send Bad Tuesday your policies and numbers from your own email and files, each waiting for your yes.",
+  "author": { "name": "Bad Tuesday", "url": "https://www.badtuesday.co.uk" },
+  "homepage": "https://www.badtuesday.co.uk",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
