@@ -12,5 +12,16 @@
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "icon": "./.claude-plugin/icon.jpg",
-  "privacyPolicyUrl": "https://app.badtuesday.co.uk/privacy"
+  "privacyPolicyUrl": "https://app.badtuesday.co.uk/privacy",
+  "keywords": [
+    "insurance",
+    "business insurance",
+    "cover",
+    "risk",
+    "finance"
+  ],
+  "repository": "https://github.com/bad-tuesday/plugin",
+  "documentationUrl": "https://www.badtuesday.co.uk/help",
+  "supportUrl": "https://www.badtuesday.co.uk/help",
+  "termsOfServiceUrl": "https://app.badtuesday.co.uk/terms"
 }

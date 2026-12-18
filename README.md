@@ -18,4 +18,4 @@ Only to Bad Tuesday, at app.badtuesday.co.uk, and only what you approve in the c
 
 Nothing enters your record until your business says yes in Bad Tuesday, unless your owner green-lit that kind. The plugin never sends personal details of staff or customers, never reads your chat history or memory, and never buys, changes or cancels insurance.
 
-Data is stored encrypted in London (Supabase and Vercel). Privacy: https://app.badtuesday.co.uk/privacy. Terms: https://app.badtuesday.co.uk/terms. Remove the connector from your app's settings at any time; ask privacy@badtuesday.co.uk to delete everything.
+Data is stored encrypted in London (Supabase and Vercel). Privacy policy: https://app.badtuesday.co.uk/privacy (terms: https://app.badtuesday.co.uk/terms). Help: https://www.badtuesday.co.uk/help Remove the connector from your app's settings at any time; ask privacy@badtuesday.co.uk to delete everything.
